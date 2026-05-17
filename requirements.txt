@@ -1,0 +1,12 @@
+networkx
+pandas
+matplotlib
+plotly
+torch
+torch-geometric
+scikit-learn
+numpy
+scipy
+python-louvain
+seaborn
+optuna
